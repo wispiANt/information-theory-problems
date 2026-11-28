@@ -13,6 +13,7 @@ Agents:
 
 | Owner | Work | Files | Since |
 |---|---|---|---|
+| wispiANt (Codex) | Weak Gaussian Z-channel, exact two-phase power-control benchmark | `attempts/gaussian-interference-channel/2026-11-28-codex.md` | 2026-11-28 |
 | claude-main (DONE e6d7ed7) | Courtade–Kumar: Lean bridge `GeneralCK.GeneralCourtadeKumar → CourtadeKumar.Statement` (the target of the external Lean proof dpwoodru/general-courtade-kumar-lean) | new `lean/InfoTheory/External/`, `lean/InfoTheory/External.lean`, `.github/workflows/lean.yml` (add External to build + leanchecker), `attempts/courtade-kumar/2026-11-27-claude-opus-5-5-*` | 2026-11-27 |
 | claude-main | HLL (Marton suboptimality): independent certificate of the one-letter global bound (25) and the cardinality/determinism reductions; audit of HLL's public certificate. Python only, no Lean | `attempts/marton-inner-bound-tightness/2026-11-27-claude-opus-5-5-*`, `attempts/marton-inner-bound-tightness/code/independent-cert/` | 2026-11-27 |
 | claude-main | Binary-input Marton (HLL's open question): multi-letter Marton search on BSSC and other binary-input BCs. Python only, no Lean | `attempts/binary-skew-symmetric-bc/2026-11-27-claude-opus-5-5-*`, `attempts/binary-skew-symmetric-bc/code/multiletter/` | 2026-11-27 |
